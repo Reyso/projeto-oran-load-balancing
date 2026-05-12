@@ -13,7 +13,7 @@ import numpy as np
 class Cell:
     """Represents a 5G NR cell."""
 
-    def __init__(self, cell_id, max_prb=106, prb_per_user=4):
+    def __init__(self, cell_id, max_prb=106, prb_per_user=4, x=0, y=0):
         """
         Initialize a cell.
 
@@ -21,10 +21,14 @@ class Cell:
             cell_id: Unique identifier for this cell
             max_prb: Maximum Physical Resource Blocks (106 for 20MHz)
             prb_per_user: PRBs consumed per user (~4)
+            x: X coordinate (meters)
+            y: Y coordinate (meters)
         """
         self.cell_id = cell_id
         self.max_prb = max_prb
         self.prb_per_user = prb_per_user
+        self.x = x
+        self.y = y
         self.users = []  # List of User objects
         self.handover_count = 0
         self.failed_handovers = 0

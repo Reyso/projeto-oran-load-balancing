@@ -6,7 +6,7 @@ import numpy as np
 class User:
     """Represents a single User Equipment (UE) in the network."""
 
-    def __init__(self, user_id, cell_id, arrival_time, traffic_type='medium'):
+    def __init__(self, user_id, cell_id, arrival_time, traffic_type='medium', x=0, y=0):
         """
         Initialize a user.
 
@@ -15,12 +15,16 @@ class User:
             cell_id: Current cell assignment
             arrival_time: When this user arrived (seconds)
             traffic_type: 'low' (voz), 'medium' (video), 'high' (download)
+            x: X coordinate (meters)
+            y: Y coordinate (meters)
         """
         self.user_id = user_id
         self.cell_id = cell_id
         self.arrival_time = arrival_time
         self.departure_time = None
         self.traffic_type = traffic_type
+        self.x = x
+        self.y = y
 
         # Throughput based on traffic type (Mbps)
         throughput_ranges = {

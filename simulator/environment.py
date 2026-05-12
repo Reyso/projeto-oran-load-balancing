@@ -6,6 +6,7 @@ from .cell import Cell
 from .user import User
 from .ric import NearRTRIC
 from .xapp import LoadBalancerxApp
+from .scenario import create_urban_scenario, get_random_user_position
 
 
 class RANSimulator:
@@ -21,15 +22,8 @@ class RANSimulator:
         self.config = config
         self.env = simpy.Environment()
 
-        # Create cells
-        self.cells = [
-            Cell(
-                cell_id=i,
-                max_prb=config['cell_config']['num_prb'],
-                prb_per_user=config['cell_config']['prb_per_user']
-            )
-            for i in range(config['num_cells'])
-        ]
+        # Create cells with geographic positions (urban scenario)
+        self.cells = create_urban_scenario()
 
         # Create xApp and RIC
         self.xapp = LoadBalancerxApp()
@@ -56,12 +50,15 @@ class RANSimulator:
                 p=[0.3, 0.5, 0.2]
             )
             cell = np.random.choice(self.cells)
+            x, y = get_random_user_position(cell, radius=150)
 
             user = User(
                 user_id=self.user_counter,
                 cell_id=cell.cell_id,
                 arrival_time=self.env.now,
-                traffic_type=traffic_type
+                traffic_type=traffic_type,
+                x=x,
+                y=y
             )
 
             if cell.add_user(user):
