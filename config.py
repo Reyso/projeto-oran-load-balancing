@@ -31,7 +31,7 @@ REALISTIC_SCENARIO = {
 
     'traffic_config': {
         # Poisson arrival (3GPP TR 36.814)
-        'user_arrival_rate': 0.05,  # ~1 user per 20s on average
+        'user_arrival_rate': 0.2,  # ~1 user per 20s on average
 
         # Session duration by type (Gaussian)
         'session_duration': {

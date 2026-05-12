@@ -206,7 +206,7 @@ def main():
     simulator, results = run_simulation_episode(
         episode_id=0,
         config=config,
-        duration=3600  # 5 minutes for better visualization
+        duration=7200  # 5 minutes for better visualization
     )
 
     # Save results
