@@ -1,0 +1,8 @@
+# Generated figures - do not commit
+*.png
+*.jpg
+*.pdf
+*.svg
+
+# Keep the directory
+!.gitignore

@@ -31,8 +31,8 @@ def main():
     # Plot scenario overview
     print("\n2️⃣  Plotting network topology...")
     fig1, ax1 = plot_scenario_overview(cells, title="O-RAN Urban Scenario (500m × 500m)")
-    fig1.savefig('scenario_topology.png', dpi=150, bbox_inches='tight')
-    print("   ✅ Saved: scenario_topology.png")
+    fig1.savefig('figures/scenario_topology.png', dpi=150, bbox_inches='tight')
+    print("   ✅ Saved: figures/scenario_topology.png")
 
     # Step 2: Run simulation
     print("\n3️⃣  Running 300-second simulation to collect user positions and metrics...")
@@ -60,15 +60,15 @@ def main():
                 users_by_cell[user.cell_id].append(user)
 
         fig, ax = plot_network_state(cells, users_by_cell, timestamp=t)
-        filename = f'network_state_t{t}s.png'
+        filename = f'figures/network_state_t{t}s.png'
         fig.savefig(filename, dpi=150, bbox_inches='tight')
-        print(f"   ✅ Saved: {filename}")
+        print(f"   ✅ Saved: figures/network_state_t{t}s.png")
 
     # Step 4: Plot metrics over time
     print("\n5️⃣  Plotting metrics evolution...")
     fig = plot_metrics_over_time(results['metrics_history'])
-    fig.savefig('metrics_evolution.png', dpi=150, bbox_inches='tight')
-    print("   ✅ Saved: metrics_evolution.png")
+    fig.savefig('figures/metrics_evolution.png', dpi=150, bbox_inches='tight')
+    print("   ✅ Saved: figures/metrics_evolution.png")
 
     # Step 5: Print statistics
     print("\n6️⃣  Final Statistics:")
@@ -82,11 +82,11 @@ def main():
     print("\n" + "="*70)
     print("✅ Visualization complete!")
     print("   Generated files:")
-    print("   - scenario_topology.png (network layout)")
-    print("   - network_state_t30s.png (users at 30s)")
-    print("   - network_state_t150s.png (users at 150s)")
-    print("   - network_state_t300s.png (users at 300s)")
-    print("   - metrics_evolution.png (metrics over time)")
+    print("   - figures/scenario_topology.png (network layout)")
+    print("   - figures/network_state_t30s.png (users at 30s)")
+    print("   - figures/network_state_t150s.png (users at 150s)")
+    print("   - figures/network_state_t300s.png (users at 300s)")
+    print("   - figures/metrics_evolution.png (metrics over time)")
     print("="*70 + "\n")
 
     return 0
