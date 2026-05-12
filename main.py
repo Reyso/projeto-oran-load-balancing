@@ -7,8 +7,10 @@ user distribution, and performance metrics.
 """
 
 import json
+import glob
 import numpy as np
 import matplotlib.pyplot as plt
+from datetime import datetime
 from simulator import RANSimulator
 from simulator.scenario import create_urban_scenario
 from visualization import plot_scenario_overview, plot_network_state, plot_metrics_over_time
@@ -62,14 +64,20 @@ def visualize_scenario(simulator, results):
     print("📊 VISUALIZING SCENARIO")
     print("="*60)
 
+    # Generate timestamp for this run
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    print(f"\n🕐 Scenario ID: {timestamp}")
+
     # Get cells from simulator
     cells = simulator.cells
 
     # 1. Plot scenario topology
     print("\n1️⃣  Plotting network topology...")
-    fig1, _ = plot_scenario_overview(cells, title="O-RAN Urban Scenario (500m × 500m)")
-    fig1.savefig('figures/scenario_topology.png', dpi=150, bbox_inches='tight')
-    print("   ✅ Saved: figures/scenario_topology.png")
+    title = f"O-RAN Urban Scenario (500m × 500m)\n[ID: {timestamp}]"
+    fig1, _ = plot_scenario_overview(cells, title=title)
+    filename = f'figures/scenario_topology_{timestamp}.png'
+    fig1.savefig(filename, dpi=150, bbox_inches='tight')
+    print(f"   ✅ Saved: {filename}")
     plt.close(fig1)
 
     # 2. Plot network state at key times
@@ -86,22 +94,52 @@ def visualize_scenario(simulator, results):
                 users_by_cell[user.cell_id].append(user)
 
         fig, _ = plot_network_state(cells, users_by_cell, timestamp=t)
-        filename = f'figures/network_state_t{int(t)}s.png'
+        filename = f'figures/network_state_t{int(t)}s_{timestamp}.png'
         fig.savefig(filename, dpi=150, bbox_inches='tight')
-        print(f"   ✅ Saved: figures/network_state_t{int(t)}s.png")
+        print(f"   ✅ Saved: figures/network_state_t{int(t)}s_{timestamp}.png")
         plt.close(fig)
 
     # 3. Plot metrics over time
     print("\n3️⃣  Plotting metrics evolution...")
     if results['metrics_history']:
         fig = plot_metrics_over_time(results['metrics_history'])
-        fig.savefig('figures/metrics_evolution.png', dpi=150, bbox_inches='tight')
-        print("   ✅ Saved: figures/metrics_evolution.png")
+        filename = f'figures/metrics_evolution_{timestamp}.png'
+        fig.savefig(filename, dpi=150, bbox_inches='tight')
+        print(f"   ✅ Saved: {filename}")
         plt.close(fig)
+
+    # 4. Save scenario metadata
+    print("\n4️⃣  Saving scenario metadata...")
+    metadata = {
+        'scenario_id': timestamp,
+        'timestamp': datetime.now().isoformat(),
+        'duration_seconds': results['duration'],
+        'total_users': results['total_users'],
+        'arrival_rate': simulator.config['traffic_config']['user_arrival_rate'],
+        'traffic_mix': simulator.config['traffic_config']['traffic_mix'],
+        'num_cells': simulator.config['num_cells'],
+        'high_demand_percentage': simulator.config['traffic_config']['traffic_mix']['high_demand'] * 100,
+    }
+
+    if results['metrics_history']:
+        metrics_array = np.array([m['load_imbalance'] for m in results['metrics_history']])
+        metadata['load_imbalance_stats'] = {
+            'min': float(np.min(metrics_array)),
+            'max': float(np.max(metrics_array)),
+            'mean': float(np.mean(metrics_array)),
+            'std': float(np.std(metrics_array)),
+        }
+
+    metadata_file = f'figures/scenario_metadata_{timestamp}.json'
+    with open(metadata_file, 'w') as f:
+        json.dump(metadata, f, indent=2)
+    print(f"   ✅ Saved: {metadata_file}")
 
     print("\n" + "="*60)
     print("✅ Visualization complete!")
     print("="*60)
+
+    return timestamp
 
 
 def main():
@@ -129,7 +167,7 @@ def main():
     simulator, results = run_simulation_episode(
         episode_id=0,
         config=config,
-        duration=300  # 5 minutes for better visualization
+        duration=3600  # 5 minutes for better visualization
     )
 
     # Save results
@@ -158,24 +196,45 @@ def main():
         print(f"  Std:  {np.std(metrics_array):.2f}%")
 
     # Visualize scenario
-    visualize_scenario(simulator, results)
+    scenario_id = visualize_scenario(simulator, results)
 
     # Print user summary
     print("\n👥 User Summary:")
     print(f"  Total arrivals: {results['total_users']}")
     print(f"  Active at end: {results['metrics_history'][-1]['total_users'] if results['metrics_history'] else 0}")
 
+    # Create/Update scenario index
+    print("\n📚 Creating scenario index...")
+    scenario_files = sorted(glob.glob('figures/scenario_metadata_*.json'))
+
+    index = {
+        'total_scenarios': len(scenario_files),
+        'latest_scenario_id': scenario_id,
+        'scenarios': []
+    }
+
+    for metadata_file in scenario_files:
+        with open(metadata_file, 'r') as f:
+            scenario_data = json.load(f)
+            index['scenarios'].append(scenario_data)
+
+    with open('figures/SCENARIO_INDEX.json', 'w') as f:
+        json.dump(index, f, indent=2)
+    print(f"   ✅ Index updated: figures/SCENARIO_INDEX.json ({len(scenario_files)} scenarios)")
+
     # Summary
     print("\n" + "="*70)
     print("✅ SIMULATION AND VISUALIZATION COMPLETE!")
     print("="*70)
+    print(f"\n🆔 Scenario ID: {scenario_id}")
     print("\nGenerated files:")
-    print("  📊 figures/scenario_topology.png - Network layout with coverage areas")
-    print("  📍 figures/network_state_t*.png - User distribution at key times")
-    print("  📈 figures/metrics_evolution.png - Load imbalance, fairness, throughput")
-    print("  📋 test_results.json - Raw metrics data")
-    print("\nDirectory structure:")
-    print("  figures/ - All visualization outputs")
+    print(f"  📊 figures/scenario_topology_{scenario_id}.png")
+    print(f"  📍 figures/network_state_t*_{scenario_id}.png")
+    print(f"  📈 figures/metrics_evolution_{scenario_id}.png")
+    print(f"  📋 figures/scenario_metadata_{scenario_id}.json")
+    print("  📚 figures/SCENARIO_INDEX.json - Index of all scenarios")
+    print("\nTo view scenario index:")
+    print("  cat figures/SCENARIO_INDEX.json | python -m json.tool")
     print("\nNext steps:")
     print("  python test_full.py - Run comprehensive test suite")
     print("="*70 + "\n")
