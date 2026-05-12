@@ -1,8 +1,15 @@
+# Generated scenario folders - do not commit
+scenario_*/
+
+# Generated index file
+SCENARIO_INDEX.json
+
 # Generated figures - do not commit
 *.png
 *.jpg
 *.pdf
 *.svg
+*.json
 
 # Keep the directory
 !.gitignore

@@ -8,6 +8,7 @@ user distribution, and performance metrics.
 
 import json
 import glob
+import os
 import numpy as np
 import matplotlib.pyplot as plt
 from datetime import datetime
@@ -68,6 +69,11 @@ def visualize_scenario(simulator, results):
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     print(f"\n🕐 Scenario ID: {timestamp}")
 
+    # Create scenario folder
+    scenario_dir = f'figures/scenario_{timestamp}'
+    os.makedirs(scenario_dir, exist_ok=True)
+    print(f"   📁 Created folder: {scenario_dir}")
+
     # Get cells from simulator
     cells = simulator.cells
 
@@ -75,7 +81,7 @@ def visualize_scenario(simulator, results):
     print("\n1️⃣  Plotting network topology...")
     title = f"O-RAN Urban Scenario (500m × 500m)\n[ID: {timestamp}]"
     fig1, _ = plot_scenario_overview(cells, title=title)
-    filename = f'figures/scenario_topology_{timestamp}.png'
+    filename = f'{scenario_dir}/scenario_topology.png'
     fig1.savefig(filename, dpi=150, bbox_inches='tight')
     print(f"   ✅ Saved: {filename}")
     plt.close(fig1)
@@ -94,18 +100,18 @@ def visualize_scenario(simulator, results):
                 users_by_cell[user.cell_id].append(user)
 
         fig, _ = plot_network_state(cells, users_by_cell, timestamp=t)
-        filename = f'figures/network_state_t{int(t)}s_{timestamp}.png'
+        filename = f'{scenario_dir}/network_state_t{int(t)}s.png'
         fig.savefig(filename, dpi=150, bbox_inches='tight')
-        print(f"   ✅ Saved: figures/network_state_t{int(t)}s_{timestamp}.png")
+        print(f"   ✅ Saved: network_state_t{int(t)}s.png")
         plt.close(fig)
 
     # 3. Plot metrics over time
     print("\n3️⃣  Plotting metrics evolution...")
     if results['metrics_history']:
         fig = plot_metrics_over_time(results['metrics_history'])
-        filename = f'figures/metrics_evolution_{timestamp}.png'
+        filename = f'{scenario_dir}/metrics_evolution.png'
         fig.savefig(filename, dpi=150, bbox_inches='tight')
-        print(f"   ✅ Saved: {filename}")
+        print(f"   ✅ Saved: metrics_evolution.png")
         plt.close(fig)
 
     # 4. Save scenario metadata
@@ -130,10 +136,43 @@ def visualize_scenario(simulator, results):
             'std': float(np.std(metrics_array)),
         }
 
-    metadata_file = f'figures/scenario_metadata_{timestamp}.json'
+    metadata_file = f'{scenario_dir}/metadata.json'
     with open(metadata_file, 'w') as f:
         json.dump(metadata, f, indent=2)
-    print(f"   ✅ Saved: {metadata_file}")
+    print(f"   ✅ Saved: metadata.json")
+
+    # 5. Create README for scenario
+    readme_content = f"""# Scenario {timestamp}
+
+## Configuration
+- **Scenario ID:** {timestamp}
+- **Duration:** {results['duration']} seconds
+- **Total Users:** {results['total_users']}
+- **Arrival Rate:** {simulator.config['traffic_config']['user_arrival_rate']:.3f} users/second
+- **Number of Cells:** {simulator.config['num_cells']}
+
+## Traffic Mix
+- Low Demand:    {simulator.config['traffic_config']['traffic_mix']['low_demand']*100:.0f}%
+- Medium Demand: {simulator.config['traffic_config']['traffic_mix']['medium_demand']*100:.0f}%
+- High Demand:   {simulator.config['traffic_config']['traffic_mix']['high_demand']*100:.0f}%
+
+## Metrics
+- Load Imbalance (Min): {metadata['load_imbalance_stats']['min']:.2f}%
+- Load Imbalance (Max): {metadata['load_imbalance_stats']['max']:.2f}%
+- Load Imbalance (Mean): {metadata['load_imbalance_stats']['mean']:.2f}%
+- Load Imbalance (Std): {metadata['load_imbalance_stats']['std']:.2f}%
+
+## Files
+- `scenario_topology.png` - Network layout with coverage areas
+- `network_state_t*s.png` - User distribution at different times
+- `metrics_evolution.png` - Load imbalance, fairness, throughput over time
+- `metadata.json` - Full scenario configuration and statistics
+"""
+
+    readme_file = f'{scenario_dir}/README.md'
+    with open(readme_file, 'w') as f:
+        f.write(readme_content)
+    print(f"   ✅ Saved: README.md")
 
     print("\n" + "="*60)
     print("✅ Visualization complete!")
@@ -205,38 +244,44 @@ def main():
 
     # Create/Update scenario index
     print("\n📚 Creating scenario index...")
-    scenario_files = sorted(glob.glob('figures/scenario_metadata_*.json'))
+    scenario_dirs = sorted(glob.glob('figures/scenario_*/'))
 
     index = {
-        'total_scenarios': len(scenario_files),
+        'total_scenarios': len(scenario_dirs),
         'latest_scenario_id': scenario_id,
         'scenarios': []
     }
 
-    for metadata_file in scenario_files:
-        with open(metadata_file, 'r') as f:
-            scenario_data = json.load(f)
-            index['scenarios'].append(scenario_data)
+    for scenario_folder in scenario_dirs:
+        metadata_file = f'{scenario_folder}metadata.json'
+        if os.path.exists(metadata_file):
+            with open(metadata_file, 'r') as f:
+                scenario_data = json.load(f)
+                index['scenarios'].append(scenario_data)
 
     with open('figures/SCENARIO_INDEX.json', 'w') as f:
         json.dump(index, f, indent=2)
-    print(f"   ✅ Index updated: figures/SCENARIO_INDEX.json ({len(scenario_files)} scenarios)")
+    print(f"   ✅ Index updated: SCENARIO_INDEX.json ({len(scenario_dirs)} scenarios)")
 
     # Summary
     print("\n" + "="*70)
     print("✅ SIMULATION AND VISUALIZATION COMPLETE!")
     print("="*70)
     print(f"\n🆔 Scenario ID: {scenario_id}")
-    print("\nGenerated files:")
-    print(f"  📊 figures/scenario_topology_{scenario_id}.png")
-    print(f"  📍 figures/network_state_t*_{scenario_id}.png")
-    print(f"  📈 figures/metrics_evolution_{scenario_id}.png")
-    print(f"  📋 figures/scenario_metadata_{scenario_id}.json")
-    print("  📚 figures/SCENARIO_INDEX.json - Index of all scenarios")
-    print("\nTo view scenario index:")
+    print(f"\n📁 Folder Structure:")
+    print(f"   figures/")
+    print(f"   └── scenario_{scenario_id}/")
+    print(f"       ├── scenario_topology.png")
+    print(f"       ├── network_state_t*.png")
+    print(f"       ├── metrics_evolution.png")
+    print(f"       ├── metadata.json")
+    print(f"       └── README.md")
+    print(f"   └── SCENARIO_INDEX.json (all scenarios)")
+    print("\nTo view this scenario:")
+    print(f"  ls -lh figures/scenario_{scenario_id}/")
+    print(f"  cat figures/scenario_{scenario_id}/README.md")
+    print("\nTo view all scenarios:")
     print("  cat figures/SCENARIO_INDEX.json | python -m json.tool")
-    print("\nNext steps:")
-    print("  python test_full.py - Run comprehensive test suite")
     print("="*70 + "\n")
 
 

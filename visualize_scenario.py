@@ -9,6 +9,7 @@ Creates plots showing:
 """
 
 import sys
+import os
 import json
 import glob
 import numpy as np
@@ -29,6 +30,11 @@ def main():
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     print(f"\n🕐 Scenario ID: {timestamp}")
 
+    # Create scenario folder
+    scenario_dir = f'figures/scenario_{timestamp}'
+    os.makedirs(scenario_dir, exist_ok=True)
+    print(f"   📁 Created folder: {scenario_dir}")
+
     # Step 1: Show scenario topology
     print("\n1️⃣  Creating urban scenario with 4 cells...")
     cells = create_urban_scenario()
@@ -40,9 +46,9 @@ def main():
     print("\n2️⃣  Plotting network topology...")
     title = f"O-RAN Urban Scenario (500m × 500m)\n[ID: {timestamp}]"
     fig1, ax1 = plot_scenario_overview(cells, title=title)
-    filename = f'figures/scenario_topology_{timestamp}.png'
+    filename = f'{scenario_dir}/scenario_topology.png'
     fig1.savefig(filename, dpi=150, bbox_inches='tight')
-    print(f"   ✅ Saved: {filename}")
+    print(f"   ✅ Saved: scenario_topology.png")
     plt.close(fig1)
 
     # Step 2: Run simulation
@@ -71,17 +77,17 @@ def main():
                 users_by_cell[user.cell_id].append(user)
 
         fig, ax = plot_network_state(cells, users_by_cell, timestamp=t)
-        filename = f'figures/network_state_t{t}s_{timestamp}.png'
+        filename = f'{scenario_dir}/network_state_t{t}s.png'
         fig.savefig(filename, dpi=150, bbox_inches='tight')
-        print(f"   ✅ Saved: figures/network_state_t{t}s_{timestamp}.png")
+        print(f"   ✅ Saved: network_state_t{t}s.png")
         plt.close(fig)
 
     # Step 4: Plot metrics over time
     print("\n5️⃣  Plotting metrics evolution...")
     fig = plot_metrics_over_time(results['metrics_history'])
-    filename = f'figures/metrics_evolution_{timestamp}.png'
+    filename = f'{scenario_dir}/metrics_evolution.png'
     fig.savefig(filename, dpi=150, bbox_inches='tight')
-    print(f"   ✅ Saved: {filename}")
+    print(f"   ✅ Saved: metrics_evolution.png")
     plt.close(fig)
 
     # Step 5: Save metadata
@@ -92,6 +98,8 @@ def main():
         'duration_seconds': results['duration'],
         'total_users': results['total_users'],
         'num_cells': simulator.config['num_cells'],
+        'arrival_rate': simulator.config['traffic_config']['user_arrival_rate'],
+        'traffic_mix': simulator.config['traffic_config']['traffic_mix'],
     }
 
     if results['metrics_history']:
@@ -100,12 +108,13 @@ def main():
             'min': float(np.min(metrics_array)),
             'max': float(np.max(metrics_array)),
             'mean': float(np.mean(metrics_array)),
+            'std': float(np.std(metrics_array)),
         }
 
-    metadata_file = f'figures/scenario_metadata_{timestamp}.json'
+    metadata_file = f'{scenario_dir}/metadata.json'
     with open(metadata_file, 'w') as f:
         json.dump(metadata, f, indent=2)
-    print(f"   ✅ Saved: {metadata_file}")
+    print(f"   ✅ Saved: metadata.json")
 
     # Step 6: Print statistics
     print("\n7️⃣  Final Statistics:")
@@ -118,32 +127,38 @@ def main():
 
     # Step 7: Create/Update scenario index
     print("\n8️⃣  Creating scenario index...")
-    scenario_files = sorted(glob.glob('figures/scenario_metadata_*.json'))
+    scenario_dirs = sorted(glob.glob('figures/scenario_*/'))
 
     index = {
-        'total_scenarios': len(scenario_files),
+        'total_scenarios': len(scenario_dirs),
         'latest_scenario_id': timestamp,
         'scenarios': []
     }
 
-    for metadata_file in scenario_files:
-        with open(metadata_file, 'r') as f:
-            scenario_data = json.load(f)
-            index['scenarios'].append(scenario_data)
+    for scenario_folder in scenario_dirs:
+        metadata_file = f'{scenario_folder}metadata.json'
+        if os.path.exists(metadata_file):
+            with open(metadata_file, 'r') as f:
+                scenario_data = json.load(f)
+                index['scenarios'].append(scenario_data)
 
     with open('figures/SCENARIO_INDEX.json', 'w') as f:
         json.dump(index, f, indent=2)
-    print(f"   ✅ Index updated: {len(scenario_files)} scenarios")
+    print(f"   ✅ Index updated: {len(scenario_dirs)} scenarios")
 
     print("\n" + "="*70)
     print("✅ Visualization complete!")
     print(f"\n🆔 Scenario ID: {timestamp}")
-    print("   Generated files:")
-    print(f"   - figures/scenario_topology_{timestamp}.png")
-    print(f"   - figures/network_state_t*_{timestamp}.png")
-    print(f"   - figures/metrics_evolution_{timestamp}.png")
-    print(f"   - figures/scenario_metadata_{timestamp}.json")
-    print("   - figures/SCENARIO_INDEX.json (index of all scenarios)")
+    print(f"\n📁 Folder Structure:")
+    print(f"   figures/")
+    print(f"   └── scenario_{timestamp}/")
+    print(f"       ├── scenario_topology.png")
+    print(f"       ├── network_state_t*.png")
+    print(f"       ├── metrics_evolution.png")
+    print(f"       └── metadata.json")
+    print(f"   └── SCENARIO_INDEX.json (all scenarios)")
+    print("\nTo view this scenario:")
+    print(f"   ls -lh figures/scenario_{timestamp}/")
     print("="*70 + "\n")
 
     return 0
