@@ -1,0 +1,1196 @@
+{
+  "duration": 120,
+  "total_users": 4,
+  "metrics_history": [
+    {
+      "timestamp": 1,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 2,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 3,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 4,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 5,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 6,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 7,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 8,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 9,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 10,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 11,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 12,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 13,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 14,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 15,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 16,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 17,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 18,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 19,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 20,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 21,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 22,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 23,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 24,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 25,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 26,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 27,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 28,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 29,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 30,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 31,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 32,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 33,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 34,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 35,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 36,
+      "load_imbalance": 0.0,
+      "fairness": 1.0,
+      "avg_throughput": 0,
+      "min_throughput": 0,
+      "max_throughput": 0,
+      "prb_utilization": 0.0,
+      "total_users": 0
+    },
+    {
+      "timestamp": 37,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 38,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 39,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 40,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 41,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 42,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 43,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 44,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 45,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 46,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 47,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 48,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 49,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 50,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 51,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 52,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 53,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 54,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 55,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 56,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 57,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 58,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 59,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 60,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 61,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 62,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 63,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 64,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 65,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 66,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 67,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 68,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 69,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 70,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 71,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 1.0,
+      "avg_throughput": 0.5831102813412179,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 0.5831102813412179,
+      "prb_utilization": 0.9433962264150944,
+      "total_users": 1
+    },
+    {
+      "timestamp": 72,
+      "load_imbalance": 1.8867924528301887,
+      "fairness": 0.6395493532118923,
+      "avg_throughput": 2.3393058896908263,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 4.095501498040434,
+      "prb_utilization": 1.8867924528301887,
+      "total_users": 2
+    },
+    {
+      "timestamp": 73,
+      "load_imbalance": 1.8867924528301887,
+      "fairness": 0.6395493532118923,
+      "avg_throughput": 2.3393058896908263,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 4.095501498040434,
+      "prb_utilization": 1.8867924528301887,
+      "total_users": 2
+    },
+    {
+      "timestamp": 74,
+      "load_imbalance": 1.8867924528301887,
+      "fairness": 0.6395493532118923,
+      "avg_throughput": 2.3393058896908263,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 4.095501498040434,
+      "prb_utilization": 1.8867924528301887,
+      "total_users": 2
+    },
+    {
+      "timestamp": 75,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 76,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 77,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 78,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 79,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 80,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 81,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 82,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 83,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 84,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 85,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 86,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 87,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 88,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 89,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 90,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 91,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 92,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 93,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 94,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 95,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 96,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 97,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 98,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 99,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 100,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 101,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 102,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 103,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 104,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 105,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 106,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 107,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 108,
+      "load_imbalance": 1.6340101958196955,
+      "fairness": 0.7328156676970594,
+      "avg_throughput": 3.3453311433314123,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 2.830188679245283,
+      "total_users": 3
+    },
+    {
+      "timestamp": 109,
+      "load_imbalance": 2.668327476175651,
+      "fairness": 0.7872526010053352,
+      "avg_throughput": 3.365830356144538,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 3.7735849056603774,
+      "total_users": 4
+    },
+    {
+      "timestamp": 110,
+      "load_imbalance": 2.668327476175651,
+      "fairness": 0.7872526010053352,
+      "avg_throughput": 3.365830356144538,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 3.7735849056603774,
+      "total_users": 4
+    },
+    {
+      "timestamp": 111,
+      "load_imbalance": 2.668327476175651,
+      "fairness": 0.7872526010053352,
+      "avg_throughput": 3.365830356144538,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 3.7735849056603774,
+      "total_users": 4
+    },
+    {
+      "timestamp": 112,
+      "load_imbalance": 2.668327476175651,
+      "fairness": 0.7872526010053352,
+      "avg_throughput": 3.365830356144538,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 3.7735849056603774,
+      "total_users": 4
+    },
+    {
+      "timestamp": 113,
+      "load_imbalance": 2.668327476175651,
+      "fairness": 0.7872526010053352,
+      "avg_throughput": 3.365830356144538,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 3.7735849056603774,
+      "total_users": 4
+    },
+    {
+      "timestamp": 114,
+      "load_imbalance": 2.668327476175651,
+      "fairness": 0.7872526010053352,
+      "avg_throughput": 3.365830356144538,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 3.7735849056603774,
+      "total_users": 4
+    },
+    {
+      "timestamp": 115,
+      "load_imbalance": 2.668327476175651,
+      "fairness": 0.7872526010053352,
+      "avg_throughput": 3.365830356144538,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 3.7735849056603774,
+      "total_users": 4
+    },
+    {
+      "timestamp": 116,
+      "load_imbalance": 2.668327476175651,
+      "fairness": 0.7872526010053352,
+      "avg_throughput": 3.365830356144538,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 3.7735849056603774,
+      "total_users": 4
+    },
+    {
+      "timestamp": 117,
+      "load_imbalance": 2.668327476175651,
+      "fairness": 0.7872526010053352,
+      "avg_throughput": 3.365830356144538,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 3.7735849056603774,
+      "total_users": 4
+    },
+    {
+      "timestamp": 118,
+      "load_imbalance": 2.668327476175651,
+      "fairness": 0.7872526010053352,
+      "avg_throughput": 3.365830356144538,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 3.7735849056603774,
+      "total_users": 4
+    },
+    {
+      "timestamp": 119,
+      "load_imbalance": 2.668327476175651,
+      "fairness": 0.7872526010053352,
+      "avg_throughput": 3.365830356144538,
+      "min_throughput": 0.5831102813412179,
+      "max_throughput": 5.357381650612584,
+      "prb_utilization": 3.7735849056603774,
+      "total_users": 4
+    }
+  ]
+}
